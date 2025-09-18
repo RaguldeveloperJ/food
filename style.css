@@ -1,0 +1,54 @@
+body{
+    background-color: rgba(153, 205, 50, 0.233);
+}
+
+.maincontainer{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+    
+}
+.h1{
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 2px dashed gray;
+    padding: 10px;
+}
+.card{
+    background:linear-gradient( 240deg,rgba(88, 87, 88, 0.589),rgba(148, 201, 245, 0.644));
+    margin: 30px 0px;
+    padding: 15px;
+    border-radius: 10px;
+    
+    width: 300px;
+    text-align: center;
+    display:block;
+    align-items: center;
+    transition: 1s;
+    
+} 
+.card:hover{
+    transform: translateY(-15px);
+}
+
+.card img{
+    width: 290px;
+    height: 300px;
+    border-radius: 8px;
+    
+}
+.card button{
+    border-radius: 8px;
+    border: 1px solid gray;
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+}
+.card button:hover{
+    background-color: rgb(243, 160, 36);
+}
+
+
+
